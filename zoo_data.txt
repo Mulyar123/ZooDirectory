@@ -1,0 +1,13 @@
+4
+1;100.0;true;30.0
+2;50.0;false;0
+3;200.0;true;80.0
+4;200.0;true;80.0
+7
+Babun;1.2;45.0;uzkonosye;makaki;true;true;1;true
+Babunya;1.1;40.0;uzkonosye;makaki;true;true;1;true
+Gorilla;1.8;180.0;chelovekoobraznye;gorilly;false;true;3;true
+Chimpanzee;1.5;70.0;chelovekoobraznye;chimpanzee;false;false;2;true
+Marmoset;0.3;0.5;shirokonosye;marmosets;true;false;2;true
+Obama;1.4;40.0;chelovekoobraznye;gorila;false;true;2;false
+Mila;2.0;79.0;uzkonosye;grussha;true;true;2;true
